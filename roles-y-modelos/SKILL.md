@@ -16,6 +16,13 @@
 
 - Muse es el único punto con Rob. Los demás equipos no le hablan directo salvo que Rob les dé la misión.
 
+## Arquitectura (instalación de Muse)
+
+- Muse corre en una VM Linux con su propio terminal, navegador y filesystem. Desde ahí invoca los CLIs.
+- Codex CLI 0.172.0 en `~/.local/bin/codex`, auth ChatGPT de Rob, modelo por defecto GPT-6.2-Sol. Se invoca con brief por stdin y sin `--model` salvo que la tarea pida Astra.
+- Gemini CLI: **no instalada**. Se desinstaló el 4 dic 2026 por orden de Rob. No existe `gemini-api` en la VM. Para PDFs se usa solo la API de Gemini (`gemini-3.5-flash-lite`, temp 0.0, caché por SHA-256) vía el conector `custom.gemini`, nunca la CLI.
+- Antigravity CLI 1.5.24 en `~/.local/bin/agy`, OAuth Google AI Pro de Rob. Se invoca headless con stdin cerrado y `--output-format json`. En headless es solo lectura (sin `write_file`); por eso no implementa código, solo revisa por diff. Los modelos Claude y Gemini se eligen con `--model` y `--effort`.
+
 ## Revisores
 
 - Solo hay 2 revisores: Muse y Antigravity.
