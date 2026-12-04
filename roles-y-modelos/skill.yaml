@@ -1,0 +1,5 @@
+name: "roles-y-modelos"
+title: "Roles, modelos y workflows del equipo"
+description: "Roles del equipo, modelos por tarea, bolsas de uso y workflows. Úsala para decidir quién hace cada tarea y con qué modelo."
+category: "Work and knowledge"
+include_in_prompt: false
