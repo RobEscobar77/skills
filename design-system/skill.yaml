@@ -1,0 +1,5 @@
+name: "design-system"
+title: "Design System — Spaces y herramientas internas"
+description: "Design system for all of Rob's Spaces and internal tools: Nelo palette (VIP #002060, Blue #067BF2), Manrope, tokens as single source of truth, cell coding, number formats, KPI/table/badge components and delivery checklist. Use whenever building or editing a Space, widget or internal tool."
+category: "Work and knowledge"
+include_in_prompt: true

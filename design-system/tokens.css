@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Design System — Tokens v1.0
+   Opción elegida: 1) Clásica ejecutiva — Nelo
+   Fuente: Manrope | Paleta: Nelo (exacta)
+   Regla: este archivo es la ÚNICA fuente de verdad.
+   Ningún Space o herramienta interna pone un hex a mano:
+   todos importan / referencian estos tokens.
+   ========================================================================== */
+
+:root {
+  /* ---- Paleta Nelo (exacta) ---- */
+  --ds-vip: #002060;        /* Nelo VIP — headers, fondos oscuros, títulos */
+  --ds-blue: #067BF2;       /* Nelo Blue — acento primario, botones */
+  --ds-sky: #59C0FE;        /* Sky — acento secundario */
+  --ds-gray: #AAAAAA;       /* Gray — bordes, texto muted */
+  --ds-pink: #FF6AD0;       /* Pink — SOLO proyección / destacado */
+  --ds-red: #FF4344;        /* Red — alertas, bloqueado, negativos */
+  --ds-citron: #E1FF58;     /* Citron — atención, con texto oscuro */
+  --ds-green: #2DA771;      /* Green — on-track, aprobado, positivo */
+  --ds-light-gray: #EEEEEE; /* Light Gray — bandas, filas alternas */
+  --ds-white: #FFFFFF;
+  --ds-black: #333333;      /* Texto cuerpo, no negro puro */
+
+  /* ---- Semántica de celdas (de Nelo) ---- */
+  --ds-input-font: #1A73E8;  /* Dato que el usuario escribe */
+  --ds-input-fill: #FEF2CD;  /* Fondo crema del input */
+  --ds-formula-font: #333333;/* Dato calculado, sin fondo */
+  --ds-link-font: #008000;   /* Dato de otra hoja */
+  --ds-external-font: #FF0000; /* Dato externo */
+  --ds-note-font: #666666;   /* Notas, itálica 9pt */
+
+  /* ---- Superficies (variación 1: Clásica ejecutiva) ---- */
+  --ds-bg: #FFFFFF;
+  --ds-surface: #FFFFFF;
+  --ds-surface-muted: #EEEEEE;
+  --ds-border: #EEEEEE;
+  --ds-text: #333333;
+  --ds-text-muted: #666666;
+  --ds-heading: #002060;
+
+  /* ---- Tipografía ---- */
+  --ds-font: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --ds-font-size-title: 28px;
+  --ds-font-size-h1: 20px;
+  --ds-font-size-h2: 17px;
+  --ds-font-size-body: 15px;
+  --ds-font-size-small: 14px;
+  --ds-font-size-label: 12px;
+  --ds-font-size-note: 12px;
+  --ds-font-weight-title: 800;
+  --ds-font-weight-heading: 800;
+  --ds-font-weight-bold: 700;
+  --ds-font-weight-body: 400;
+  --ds-line-height: 1.5;
+
+  /* ---- Espaciado / radios / toques ---- */
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 16px;
+  --ds-space-4: 24px;
+  --ds-space-5: 32px;
+  --ds-radius-sm: 8px;
+  --ds-radius-md: 12px;
+  --ds-radius-lg: 16px;
+  --ds-radius-pill: 999px;
+  --ds-touch-min: 44px;
+  --ds-shadow-card: 0 1px 3px rgba(0, 32, 96, 0.06);
+
+  /* ---- Estados (pills) ---- */
+  --ds-state-ok-bg: #2DA771;
+  --ds-state-ok-text: #FFFFFF;
+  --ds-state-attention-bg: #E1FF58;
+  --ds-state-attention-text: #333333;
+  --ds-state-blocked-bg: #FF4344;
+  --ds-state-blocked-text: #FFFFFF;
+
+  /* ---- Formatos de número (Nelo) ---- */
+  /* Moneda: $#,##0;($#,##0);-  |  Negativos entre paréntesis, cero como - */
+  /* Porcentaje: 0.0%;(0.0%);-  |  Días: #,##0" d"  |  Fecha: yyyy-mm-dd */
+}
+
+/* ---- Componentes base (resumen, ver README.md) ---- */
+/* Título: Manrope 800, var(--ds-heading) */
+/* Header de tabla / banda de sección: fondo var(--ds-vip), texto blanco bold */
+/* Sub-banda: fondo var(--ds-light-gray), texto var(--ds-black) bold */
+/* KPI: tarjeta blanca, borde var(--ds-light-gray), radio 12, valor 32px 800 en --ds-vip, etiqueta 12px mayúsculas en --ds-gray */
+/* Botón primario: fondo var(--ds-blue), texto blanco */
+/* Botón secundario: fondo blanco, borde var(--ds-gray), texto var(--ds-vip) */
