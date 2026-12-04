@@ -16,7 +16,7 @@
 
 ## Trabajar con referencias
 
-- Antes de redactar y al revisar la pieza, consulta la guía de redacción y edición de este repo (guia-redaccion). Usa sus ejemplos para corregir pasajes concretos.
+- Antes de redactar y al revisar la pieza, consulta los patrones de escritura en references/patrones.md. Usa sus ejemplos para corregir pasajes concretos.
 
 - Lee la guía de estilo del proyecto y las referencias que Rob haya señalado para esa pieza.
 
@@ -63,3 +63,7 @@
 - Para web, enlaza la versión desde el ticket vigente. Muse realiza el QA editorial y sigue el flujo de aprobación individual e implementación.
 
 - Esta skill adapta el método de redacción usado en un proyecto educativo. Las reglas, la estructura y el rigor con fuentes verificables son los mismos. Solo cambia lo específico de cada proyecto, que vive en la ficha vigente y en la guía de estilo de ese proyecto.
+
+## Patrones de escritura
+
+- Antes de entregar, revisa la pieza contra references/patrones.md: cada patrón trae ejemplo y corrección. Una aparición aislada puede funcionar; corrige las fórmulas que se repiten o se acumulan en un mismo pasaje.
