@@ -1,9 +1,5 @@
 # skills
 
-Skills generales de Rob Escobar. Reutilizables en todos sus proyectos.
-
-Regla: aquí viven solo skills generales. Las skills propias de un proyecto viven en la carpeta `skills/` de ese proyecto y no se duplican aquí. Se usa en un proyecto ≠ vive en ese proyecto.
-
 ## Índice
 
 ### Organización y modelos
