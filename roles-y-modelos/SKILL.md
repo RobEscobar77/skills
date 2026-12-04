@@ -20,14 +20,12 @@
 
 - Muse corre en una VM Linux con su propio terminal, navegador y filesystem. Desde ahí invoca los CLIs.
 - Codex CLI 0.172.0 en `~/.local/bin/codex`, auth ChatGPT de Rob, modelo por defecto GPT-6.2-Sol. Se invoca con brief por stdin y sin `--model` salvo que la tarea pida Astra.
-- Gemini CLI: **no instalada**. Se desinstaló el 4 dic 2026 por orden de Rob. No existe `gemini-api` en la VM. Para PDFs se usa solo la API de Gemini (`gemini-3.5-flash-lite`, temp 0.0, caché por SHA-256) vía el conector `custom.gemini`, nunca la CLI.
 - Antigravity CLI 1.5.24 en `~/.local/bin/agy`, OAuth Google AI Pro de Rob. Se invoca headless con stdin cerrado y `--output-format json`. En headless es solo lectura (sin `write_file`); por eso no implementa código, solo revisa por diff. Los modelos Claude y Gemini se eligen con `--model` y `--effort`.
 
 ## Revisores
 
 - Solo hay 2 revisores: Muse y Antigravity.
-
-- Claude ya no es revisor de rutina. Si escribe Codex, revisa Antigravity. Si escribe Antigravity, Muse hace la revisión independiente.
+- Si escribe Codex, revisa Antigravity. Si escribe Antigravity, Muse hace la revisión independiente.
 
 - Claude solo entra como auditor adversarial puntual cuando Rob lo pida.
 
@@ -39,11 +37,10 @@
 
 - La bolsa 2 es Antigravity Gemini. Cubre los modelos Gemini 4 en Antigravity.
 
-- La bolsa 3 es Antigravity Claude y GPT. Es una bolsa separada de la de Gemini. Usar Claude no resta del cupo Gemini. Antigravity no da ChatGPT ni GPT-6. Solo da GPT-OSS-120b, un modelo abierto.
+- La bolsa 3 es Antigravity Claude. Es una bolsa separada de la de Gemini. Usar Claude no resta del cupo Gemini. 
 
 - La bolsa 4 es la API gratuita de Gemini. Sirve solo para leer PDFs y extraer datos. No sirve para código, revisión ni redacción.
 
-- Gemini CLI no está instalada. Se desinstaló el 4 dic 2026 por orden de Rob. No la reinstales sin preguntarle. Para PDFs se usa solo la API de Gemini, no la CLI.
 
 ## Modelo por tarea
 
@@ -67,7 +64,7 @@
 
 - Para trabajo académico como explicaciones paso a paso de reactivos, soluciones y lógica de bancos de preguntas, usa Antigravity con Claude Sonnet 5.5. Usa Opus 5.5 solo si es crítico. El cierre académico final lo hace la persona responsable de lo académico.
 
-- Para una auditoría adversarial puntual, usa Antigravity con Claude Sonnet 5.5 o el modelo que Rob pida. Hazlo solo cuando Rob lo pida, para ofertas, precios, garantías o decisiones grandes.
+- Para una auditoría adversarial, usa Antigravity con Claude Sonnet 5.5 o el modelo que Rob pida.
 
 - Para redacción y drafting, usa ChatGPT en su app, de forma manual.
 
