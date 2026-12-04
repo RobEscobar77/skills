@@ -1,8 +1,4 @@
-# skills
-
-## Índice
-
-### Organización y modelos
+#index
 
 - **roles-y-modelos** — Roles y organización (Muse Chief of Staff, Engineering, Writing, Marketing), modelos por tarea, bolsas de uso y workflows. `roles-y-modelos/SKILL.md`
   - Codex (ChatGPT): código. Gemini API (`gemini-3.5-flash-lite`): extracción de PDFs. Antigravity: revisión de PR y relevo de Codex. Claude: constructor de respaldo y especialista académico.
