@@ -12,9 +12,3 @@
 
 - **redactar** — Crear y revisar contenido público: definir el encargo, trabajar con referencias, redactar según el formato, revisar y entregar. Mismas reglas que la versión de Sí Me Quedé, sin mención a SMQ. `redactar/SKILL.md`
 - **guia-redaccion** — Patrones de escritura que conviene evitar, con ejemplo y corrección. Versión general, sin mención a SMQ. `guia-redaccion/SKILL.md`
-
-## Skills por proyecto
-
-- Sí Me Quedé: solo skills de SMQ, en su repo/carpeta `skills/`. Sin mención de otros proyectos.
-- Diván Laboral: `divan-laboral/skills/`
-- rescobar.mx: `rescobar.mx/skills/`
