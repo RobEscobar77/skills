@@ -1,0 +1,5 @@
+name: "code-review"
+title: "Code Review — dos ejes: Standards y Spec"
+description: "Review the changes since a fixed point along two axes: Standards (does the code follow this repo's documented coding standards, AGENTS.md and Rob's skills?) and Spec (does it match the Linear SIM ticket / brief?). Runs both reviews in parallel sub-agents and reports them side by side, without merging or reranking. Use when reviewing a branch, a PR, work in progress, or 'review since X'."
+category: "Work and knowledge"
+include_in_prompt: false

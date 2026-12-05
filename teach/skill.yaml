@@ -1,0 +1,5 @@
+name: "teach"
+title: "Teach — enseñar un tema en varias sesiones"
+description: "Teach the user a new skill or concept, within this workspace, over multiple sessions: mission, resources, lessons as single self-contained HTML files, learning records, reference documents and a glossary. Lessons are short, beautiful, tied to the mission and in the zone of proximal development."
+category: "Work and knowledge"
+include_in_prompt: false

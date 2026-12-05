@@ -1,0 +1,5 @@
+name: "handoff"
+title: "Handoff — pasar el trabajo a otra sesión"
+description: "Compact the current conversation into a handoff document for another agent to pick up, saved to the OS temp directory, with suggested skills for the next agent. Redacts sensitive information and references existing artifacts instead of duplicating them."
+category: "Work and knowledge"
+include_in_prompt: false
