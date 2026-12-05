@@ -1,0 +1,5 @@
+name: "research"
+title: "Research — investigate against primary sources"
+description: "Investigate a question against high-trust primary sources and capture the findings as a cited Markdown file in the repo, run as a background agent."
+category: "Work and knowledge"
+include_in_prompt: false

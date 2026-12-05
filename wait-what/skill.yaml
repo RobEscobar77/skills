@@ -1,0 +1,5 @@
+name: "wait-what"
+title: "Wait-what — re-pitch what didn't land"
+description: "Stop. That last message did not land: re-pitch it with a little context, in ASD-STE100 Simplified Technical English, using the project's ubiquitous language from GLOSSARY.md."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "retro"
+title: "Retro — retrospective on a coding session"
+description: "Conduct a retrospective on a coding session, suggesting improvements to the coding agent's environment — navigation, automated checks, coding standards, steering files, tooling — most severe first."
+category: "Work and knowledge"
+include_in_prompt: false

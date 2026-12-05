@@ -1,0 +1,5 @@
+name: "wizard"
+title: "Wizard — guide a human through Sí Me Quedé setup steps"
+description: "Generate an interactive bash wizard that walks a human through steps only they can perform, adapted for Sí Me Quedé: onboarding a B2B school for the simulacro, configuring deploy secrets (Cloudflare, Hostinger, Supabase), or publishing the monthly 128-question simulacro. Uses template.sh; never hand-edit the library above the STAGES marker."
+category: "Work and knowledge"
+include_in_prompt: false
