@@ -7,6 +7,22 @@ el 4 dic 2026: opción 1) Clásica ejecutiva, con la paleta de Nelo y Manrope.
 Úsala siempre que se cree o edite un Space, widget o herramienta interna.
 Si un Space ya existe con otros colores, al tocarlo se migra a estos tokens.
 
+## Excepción: Sí Me Quedé
+
+Los Spaces y herramientas de Sí Me Quedé **se mantienen con su marca y
+NO se les aplica la paleta Nelo**: Competitor Price Benchmark
+(`competitor-price-benchmark`), Páginas por publicar
+(`paginas-por-publicar`) y Sí Me Quedé — Links (`si-me-quede-links`).
+Su paleta es la de SMQ — Azul Petróleo `#102A43`, Coral `#FF6B6B`,
+Marfil `#F7F5F2`, Grafito `#1F2933`, Blanco `#FFFFFF` — con el check ✓
+como motivo recurrente, según la skill `simequede-artifact-design`.
+Esta excepción la ordenó Rob el 4 dic 2026 durante el rollout Nelo.
+
+La excepción es solo de color de marca: la estructura de esta skill
+(espaciado, radios, toques de 44px, formatos de número, codificación
+de celdas, mobile-first, sin fuentes remotas) sí aplica a los Spaces
+de SMQ. Nunca repintar un Space de SMQ con Nelo.
+
 ## Una sola fuente de verdad
 
 `tokens.css` y `tokens.json` en esta misma carpeta son la única fuente de
