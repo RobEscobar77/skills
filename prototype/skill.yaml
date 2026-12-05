@@ -1,0 +1,5 @@
+name: "prototype"
+title: "Prototype — prototipo desechable para responder una pregunta de diseño"
+description: "Build a throwaway prototype to answer a design question: a shareable single-file HTML demo for logic/state models (LOGIC.md), or several radically different UI variants on one route switchable with ?variant= (UI.md). Never merges into main; the validated decision does, the prototype lives on a throwaway branch."
+category: "Work and knowledge"
+include_in_prompt: false

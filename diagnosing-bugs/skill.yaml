@@ -1,0 +1,5 @@
+name: "diagnosing-bugs"
+title: "Diagnosing Bugs — bucle de diagnóstico para bugs difíciles"
+description: "Diagnosis loop for hard bugs and performance regressions. Phase 1 is a tight red-capable feedback loop, then reproduce + minimise, 3-5 falsifiable hypotheses, instrument one variable at a time, fix with a regression test at a correct seam, and cleanup. Redact secrets first. Use when the user says 'diagnose'/'debug this', or reports something broken/throwing/failing/slow."
+category: "Work and knowledge"
+include_in_prompt: false
